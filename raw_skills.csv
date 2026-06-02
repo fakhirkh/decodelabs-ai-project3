@@ -1,0 +1,21 @@
+job_role,skills
+Data Scientist,python sql machine_learning data_analysis statistics pandas numpy scikit_learn deep_learning visualization
+Machine Learning Engineer,python machine_learning deep_learning tensorflow pytorch scikit_learn data_pipelines model_deployment algorithms
+Data Analyst,sql excel data_analysis visualization statistics python pandas power_bi tableau reporting
+AI Engineer,python deep_learning tensorflow pytorch nlp computer_vision model_deployment algorithms neural_networks
+Backend Developer,python java sql apis rest_api databases node_js docker git microservices
+Frontend Developer,javascript html css react vue typescript ui_ux responsive_design git web_performance
+Full Stack Developer,javascript html css react node_js python sql databases git docker rest_api
+DevOps Engineer,docker kubernetes aws linux ci_cd git automation cloud bash shell_scripting
+Cloud Architect,aws azure google_cloud docker kubernetes cloud infrastructure devops networking security
+Cybersecurity Analyst,networking linux security python ethical_hacking firewalls encryption risk_assessment protocols
+Mobile Developer,java kotlin swift ios android react_native flutter mobile_ui git apis
+Blockchain Developer,solidity ethereum smart_contracts web3 javascript python cryptography decentralized_apps
+Robotics Engineer,python ros matlab c++ control_systems embedded_systems sensors automation kinematics
+Embedded Systems Engineer,c c++ embedded_systems microcontrollers hardware_programming rtos sensors iot protocols
+IoT Developer,python c embedded_systems mqtt sensors cloud aws iot_platforms networking automation
+NLP Engineer,python nlp transformers bert gpt text_processing deep_learning linguistics pytorch tensorflow
+Computer Vision Engineer,python opencv deep_learning tensorflow pytorch image_processing cnn object_detection matlab
+Data Engineer,python sql spark hadoop data_pipelines etl cloud aws databases kafka
+Business Intelligence Developer,sql power_bi tableau data_analysis excel reporting visualization dashboards databases
+Systems Engineer,linux networking python scripting automation shell_scripting security cloud monitoring devops
